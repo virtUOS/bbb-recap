@@ -4,7 +4,7 @@
 # from the dev secrets mount (-asr-key, -llm-key, -docs-key).
 
 # Only provides the CA bundle.
-FROM docker.io/library/alpine:3.24 AS certs
+FROM docker.io/library/alpine:3.25 AS certs
 
 FROM scratch
 ARG VERSION=unknown

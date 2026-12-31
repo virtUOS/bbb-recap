@@ -4,7 +4,7 @@
 # `go version -m bin/recap`. No RUN in the final stage, no shell in the image.
 
 # Only provides the CA bundle and an empty directory for the blob volume.
-FROM docker.io/library/alpine:3.24 AS certs
+FROM docker.io/library/alpine:3.25 AS certs
 RUN mkdir /blobs
 
 FROM scratch
